@@ -16,3 +16,9 @@
 - Satellites (fixed order): **Chat** top (#22D3EE), **Work** left (#A78BFA), **Code** right (#34D399), **GitHub** bottom (#94A3B8).
 - Solid outbound traces = task dispatch; returning arrowheads = verified evidence return.
 - Primary field: Command Midnight #070B14; shared control plane: Kimi Signal Blue #2F7CF6.
+
+## License & attribution
+
+GPL-3.0 — see `LICENSE`. Authorship: `AUTHORS`. Lineage (ADMR, pro-skills, delegate-skills, Senior-PMT-SKILLS): `NOTICE`.
+
+Author: Eng. Salah-Alssayani — Taizz University, Alsaeed Faculty of Engineering & IT, Department of Software Engineering, Taizz, Yemen (eng.salahalssayani@gmail.com)

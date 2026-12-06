@@ -18,3 +18,8 @@ https://github.com/xunionsa-com/kimi-orchestrator
 - `gate-discipline` — DoD gates, evidence packs, BLOCKED protocol
 - `session-prompts` — canonical Kimi Code CLI session template + parallel policy
 - `guided-setup` — conversational onboarding and companion-plugin checks
+
+## License & attribution
+
+GPL-3.0 — see `LICENSE` in the repository. Authorship: `AUTHORS`.
+Lineage (ADMR, pro-skills, delegate-skills, Senior-PMT-SKILLS): `NOTICE`.

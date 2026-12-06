@@ -1,0 +1,26 @@
+Kimi Orchestrator — Third-party & lineage notices
+
+This work incorporates content from the author's earlier projects:
+
+1. "senior-implementation-rules" (AI Development Master Rules, ADMR v2.0.0)
+   Copyright (c) 2026 Eng. Salah-Alssayani. GPL-3.0.
+   Source of the rule-precedence model (SEC > DOD > GEN-03 > IMP > DOC/AUD)
+   carried by the orchestrator and gate-discipline skills.
+
+2. "pro-skills-senior-full-stack-software-engineer"
+   Copyright (c) 2026 Eng. Salah-Alssayani. MIT License.
+   MIT permission notice: Permission is hereby granted, free of charge, to any person
+   obtaining a copy of this software and associated documentation files (the
+   "Software"), to deal in the Software without restriction, including without
+   limitation the rights to use, copy, modify, merge, publish, distribute,
+   sublicense, and/or sell copies of the Software.
+
+3. "delegate-skills"
+   Copyright (c) 2026 Eng. Salah-Alssayani. MIT License. (Same MIT permission notice.)
+
+4. "Senior-PMT-SKILLS"
+   Copyright (c) 2026 Eng. Salah-Alssayani. GPL-3.0.
+   Source of the ownership block and attribution pattern (D23/D25).
+
+MIT-licensed components are incorporated under MIT terms, which permit
+sublicensing; the combined work is distributed under GPL-3.0.
