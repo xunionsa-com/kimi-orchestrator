@@ -1,0 +1,29 @@
+{
+  "displayName": "Kimi Orchestrator",
+  "shortDescription": "治理式开发门禁",
+  "longDescription": "为横跨 Kimi Chat、Kimi Work、Kimi Code CLI 与 GitHub 的开发工作提供受治理的生命周期层。它强制执行显式阶段与证据门禁流转,采用 ADMR 风格的规则优先级(SEC > DOD > GEN-03 > IMP > DOC/AUD),以原始命令输出支撑的完成定义(DoD)检查、规范的 CLI 会话提示词模板,以及对话式引导配置。BLOCKED 是一等状态——绝不伪造完成。这是个人用户自建的插件,并非 Kimi 官方产品,与 Moonshot AI 无任何关联。",
+  "developerName": "XUNION",
+  "tryPrompts": [
+    "为我的项目配置受治理的编排流程",
+    "在合并前帮我做一次 DoD 门禁审查",
+    "为我的仓库生成 Kimi Code CLI 会话提示词"
+  ],
+  "skillOverrides": {
+    "orchestrator": {
+      "displayName": "编排器",
+      "description": "主生命周期模型:阶段、规则优先级,以及在 Chat、Work、CLI 与 GitHub 之间路由工作。"
+    },
+    "gate-discipline": {
+      "displayName": "门禁纪律",
+      "description": "完成定义(DoD)门禁、证据包,以及诚实的 BLOCKED 上报。"
+    },
+    "session-prompts": {
+      "displayName": "会话提示词",
+      "description": "规范的 Kimi Code CLI 会话提示词模板与并行执行策略。"
+    },
+    "guided-setup": {
+      "displayName": "引导配置",
+      "description": "对话式入门:项目登记、门禁阈值、配套插件建议。"
+    }
+  }
+}
